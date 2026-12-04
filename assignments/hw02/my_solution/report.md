@@ -114,6 +114,12 @@ circle), goal (pink star) and the chosen path in red.
 
 ![blocked, seed 0 (no path)](figures/blocked_seed0.png)
 
+# Physical map vs configuration space
+The robot's center needs 0.30 m of clearance on each side, so any gap narrower
+than 0.60 m closes in configuration space.
+So in wide: the gaps are 0.90m so they all stay open
+in mixed: the gaps are 0.35m, 0.45m and 0.75, so the first two close and the last stays open.
+in blocked: the gaps are 0.22m so they all close.
 
 # Results
 
